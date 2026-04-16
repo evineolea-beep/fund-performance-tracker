@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Meridian Global Macro Fund",
+    "manager": "Alexandra Reeves",
+    "strategy": "Global Macro",
+    "status": "Active",
+    "monthly_returns": [0.8, 1.2, -0.3, 0.9, 1.5, -0.1, 2.1, 0.4, -0.7, 1.3, 0.6, 1.1]
+  },
+  {
+    "name": "Crestline Systematic Equity",
+    "manager": "David Ng",
+    "strategy": "Systematic Equities",
+    "status": "Active",
+    "monthly_returns": [0.5, 0.8, 0.3, -0.2, 1.1, 0.7, -0.4, 0.9, 0.6, 0.3, 1.0, 0.7]
+  },
+  {
+    "name": "Northgate Fixed Income RV",
+    "manager": "Sarah Kowalski",
+    "strategy": "Fixed Income RV",
+    "status": "Active",
+    "monthly_returns": [0.3, 0.4, 0.2, 0.5, 0.1, 0.6, 0.3, -0.1, 0.4, 0.3, 0.5, 0.2]
+  },
+  {
+    "name": "Apex Multi-Strategy",
+    "manager": "James Thornton",
+    "strategy": "Multi-Strategy",
+    "status": "Active",
+    "monthly_returns": [1.0, 0.7, 0.5, -0.8, 1.4, 0.9, 0.3, 1.1, -0.2, 0.8, 1.2, 0.6]
+  },
+  {
+    "name": "Harborview Event Driven",
+    "manager": "Linda Park",
+    "strategy": "Event Driven",
+    "status": "Watch",
+    "monthly_returns": [0.2, -0.5, 0.8, 0.3, -1.2, 0.4, 0.6, -0.3, 0.1, 0.7, -0.4, 0.2]
+  },
+  {
+    "name": "Solstice Credit Opportunities",
+    "manager": "Marcus Webb",
+    "strategy": "Credit L/S",
+    "status": "Watch",
+    "monthly_returns": [-0.3, 0.4, -0.8, 0.2, -0.5, 0.1, -1.2, 0.3, -0.4, 0.6, -0.1, -0.3]
+  },
+  {
+    "name": "Pinnacle Statistical Arb",
+    "manager": "Yuki Tanaka",
+    "strategy": "Statistical Arbitrage",
+    "status": "Active",
+    "monthly_returns": [0.6, 0.4, 0.5, 0.3, 0.8, -0.2, 0.7, 0.5, 0.1, 0.4, 0.6, 0.3]
+  },
+  {
+    "name": "Redwood Capital Distressed",
+    "manager": "Kevin O'Brien",
+    "strategy": "Distressed Credit",
+    "status": "Redeeming",
+    "monthly_returns": [-0.5, -1.1, 0.3, -0.8, -1.5, 0.2, -0.6, -0.9, 0.4, -1.2, -0.3, -0.7]
+  }
+]
